@@ -1,0 +1,1 @@
+{"description":"FadeHost 部署配方（未实测）：Node.js 自启动前置层（$PORT，默认 8080）+ 建置期下載 Xray，VLESS+WS+TLS","engines":{"node":">=20 <25"},"main":"server.js","name":"fadehost-xray","private":true,"scripts":{"build":"node download-xray.js","start":"node server.js"},"version":"1.0.0"}
